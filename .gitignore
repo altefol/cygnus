@@ -1,0 +1,18 @@
+﻿################################################################################
+# Данный GITIGNORE-файл был автоматически создан Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs/cygnus/config/applicationhost.config
+/.vs/cygnus/FileContentIndex/073fb021-f7e2-43a0-a137-f77a4739adf8.vsidx
+/.vs/cygnus/FileContentIndex/8b0fa322-d107-479c-beb9-5627c791cdd3.vsidx
+/.vs/cygnus/FileContentIndex/9343dc20-c788-4298-95ce-d1dc71ca5d89.vsidx
+/.vs/cygnus/FileContentIndex/a01f24cd-86f6-4f1f-88e3-3fd06a77ddc8.vsidx
+/.vs/cygnus/FileContentIndex/edc96fed-288c-4c56-a357-44d7082c17b1.vsidx
+/.vs/cygnus/v17/.wsuo
+/.vs/cygnus/v17/DocumentLayout.backup.json
+/.vs/cygnus/v17/DocumentLayout.json
+/.vs/ProjectSettings.json
+/.vs/slnx.sqlite
+/.vs/VSWorkspaceState.json
+/.vs/cygnus/FileContentIndex/df0b264c-c9f8-4bc1-972f-082b056f5cc7.vsidx
+*.vsidx
