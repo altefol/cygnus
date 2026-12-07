@@ -1,0 +1,88 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Cygnus — компоненты для ПК и мобильных устройств</title>
+    <meta name="description" content="Cygnus проектирует и производит контроллеры, модули питания и интерфейсные компоненты для настольных и мобильных устройств. Каталог, драйверы, поддержка и магазин.">
+    <link rel="canonical" href="https://altefol.github.io/cygnus/index.html">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main" style="position:absolute;left:-999px;top:8px;z-index:2000;background:var(--accent);color:#fff;padding:10px 16px;border-radius:12px">К содержимому</a>
+
+    <header class="site-header">
+        <div class="container header__row">
+            <a class="brand" href="index.html"><img class="brand__mark" src="assets/images/Лого.png" alt="Логотип Cygnus"><span class="brand__text">Cygnus</span></a>
+            <nav class="nav" aria-label="Основное меню">
+                <a class="nav__link" href="products.html">Продукция</a>
+                <a class="nav__link" href="drivers.html">Драйверы</a>
+                <a class="nav__link" href="support.html">Поддержка</a>
+                <a class="nav__link" href="shop.html">Магазин</a>
+                <a class="nav__link" href="news.html">Новости</a>
+            </nav>
+            <div class="header__actions">
+                <a class="btn btn--ghost btn--sm desk" href="account.html">Кабинет</a>
+                <a class="btn btn--sm cart-link" href="cart.html">Корзина<span class="cart-count" hidden>0</span></a>
+                <details class="mmenu">
+                    <summary aria-label="Открыть меню"></summary><nav class="mmenu__list" aria-label="Мобильное меню">
+                        <a href="products.html">Продукция</a><a href="drivers.html">Драйверы</a><a href="support.html">Поддержка</a><a href="shop.html">Магазин</a><a href="news.html">Новости</a><a href="account.html">Кабинет</a>
+                        <a class="btn btn--sm" href="cart.html">Корзина</a>
+                    </nav>
+                </details>
+            </div>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="hero">
+            <div class="container hero__grid">
+                <div class="hero__copy">
+                    <h1>Космическая производительность от Cygnus</h1>
+                    <p class="hero__lead">Полный цикл — от схемы и валидации до серийного выпуска контроллеров, модулей питания и интерфейсов.</p>
+                    <div class="hero__cta">
+                        <a class="btn" href="products.html">Смотреть продукцию</a>
+                        <a class="btn btn--ghost" href="drivers.html">Драйверы и документация</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="section__head"><h2>Две линии, одна архитектура</h2><p>Компоненты проходят проверку совместимости на актуальных настольных и мобильных платформах.</p></div>
+                <div class="grid grid--2">
+                    <a class="cat cat--pc" href="products.html"><h3>Для ПК</h3><p>Контроллеры, питание и интерфейсы для сборок и рабочих станций.</p><span class="cat__go">Линейка Phantom</span></a>
+                    <a class="cat cat--mob" href="products.html"><h3>Для мобильных</h3><p>Энергоэффективные модули и термо‑решения для портативных устройств.</p><span class="cat__go">Линейка Starfighter</span></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="section__head head-row"><div><h2>Анонсы и релизы</h2></div><a class="btn btn--ghost btn--sm" href="news.html">Все новости</a></div>
+                <div class="grid grid--3">
+                    <article class="card"><div class="card__media"><img src="assets/images/SuperNova.png" alt="Технология SuperNova"></div><span class="badge">Релиз</span><h3>SuperNova - результаты тестов</h3><p class="card__specs">Технология Cygnus SuperNova (аналог Nvidia DLSS) успешно прошла тесты. Релиз состоится в мае 2027 года.</p><a class="btn btn--sm btn--ghost" href="news.html">Читать</a></article>
+                    <article class="card"><div class="card__media"><img src="assets/images/VoidSync.png" alt="Модуль VoidSync"></div><span class="badge badge--blue">Обновление</span><h3>VoidSync v3.4</h3><p class="card__specs">Cygnus VoidSync получила крупное обновление оптимизации.</p><a class="btn btn--sm btn--ghost" href="drivers.html">Драйверы</a></article>
+                    <article class="card"><div class="card__media"><img src="assets/images/Nebula.png" alt="Модуль Nebula"></div><span class="badge">Событие</span><h3>Cygnus на PC-Gamers 2027</h3><p class="card__specs">Концепты, анонсы и будущее компании. Анонс состоится в январе 2027 года.</p><a class="btn btn--sm btn--ghost" href="news.html">Подробнее</a></article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__col"><a class="brand" href="index.html"><span class="brand__text">Cygnus</span></a><p class="footer__about">Производство компонентов для ПК и мобильных устройств.</p></div>
+                <div class="footer__col"><h4>Продукция</h4><ul><li><a href="products.html">Каталог</a></li><li><a href="shop.html">Магазин</a></li><li><a href="drivers.html">Драйверы</a></li></ul></div>
+                <div class="footer__col"><h4>Сервис</h4><ul><li><a href="support.html">Поддержка</a></li><li><a href="account.html">Кабинет</a></li><li><a href="support.html">Гарантия</a></li></ul></div>
+                <div class="footer__col"><h4>Компания</h4><ul><li><a href="news.html">Новости</a></li><li><a href="index.html">О проекте</a></li><li><a href="support.html">Контакты</a></li></ul></div>
+            </div>
+            <div class="footer__bottom"><span>© 2026 Cygnus</span><a href="support.html">Политика конфиденциальности</a></div>
+        </div>
+    </footer>
+</body>
+</html>

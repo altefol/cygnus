@@ -1,0 +1,201 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Магазин Cygnus — покупка процессоров Phantom и видеокарт Void</title>
+    <meta name="description" content="Магазин Cygnus: покупка процессоров Phantom и видеокарт Void с актуальными ценами и наличием. Промокоды, доставка от 5 000 ₽, корзина с расчётом стоимости (учебная имитация).">
+    <link rel="canonical" href="https://altefol.github.io/cygnus/shop.html">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">К содержимому</a>
+
+    <header class="site-header">
+        <div class="container header__row">
+            <a class="brand" href="index.html"><img class="brand__mark" src="assets/images/Лого.png" alt="Логотип Cygnus"><span class="brand__text">Cygnus</span></a>
+            <nav class="nav" aria-label="Основное меню">
+                <a class="nav__link" href="products.html">Продукция</a>
+                <a class="nav__link" href="drivers.html">Драйверы</a>
+                <a class="nav__link" href="support.html">Поддержка</a>
+                <a class="nav__link is-active" href="shop.html" aria-current="page">Магазин</a>
+                <a class="nav__link" href="news.html">Новости</a>
+            </nav>
+            <div class="header__actions">
+                <a class="btn btn--ghost btn--sm desk" href="account.html">Кабинет</a>
+                <a class="btn btn--sm cart-link" href="cart.html">Корзина<span class="cart-count" hidden>0</span></a>
+                <details class="mmenu">
+                    <summary aria-label="Открыть меню"></summary>
+                    <nav class="mmenu__list" aria-label="Мобильное меню">
+                        <a href="products.html">Продукция</a>
+                        <a href="drivers.html">Драйверы</a>
+                        <a href="support.html">Поддержка</a>
+                        <a class="is-active" href="shop.html" aria-current="page">Магазин</a>
+                        <a href="news.html">Новости</a>
+                        <a href="account.html">Кабинет</a>
+                        <a class="btn btn--sm" href="cart.html">Корзина</a>
+                    </nav>
+                </details>
+            </div>
+        </div>
+    </header>
+
+    <main id="main">
+        <div class="container" style="padding-top:36px;padding-bottom:60px">
+            <nav class="crumbs" aria-label="Хлебные крошки"><a href="index.html">Главная</a> / <a href="products.html">Продукция</a> / <span>Магазин</span></nav>
+            <div class="section__head">
+                <span class="eyebrow">Магазин</span>
+                <h1>Магазин</h1>
+                <p>Здесь продаются только готовые устройства: процессоры Phantom и видеокарты Void. Цены и наличие обновлены на 08.12.2026. Технологии и компоненты, которые идут в составе систем, смотрите в <a href="products.html" style="color:var(--accent-ink)">Продукции</a>.</p>
+            </div>
+
+            <div class="notice notice--info" style="margin-bottom:24px">Акция недели: −10% на видеокарты Void по промокоду <b>VOID10</b>; −5% на процессоры Phantom по промокоду <b>PHANTOM5</b>. Применяются в корзине.</div>
+
+            <div class="toolbar" role="search">
+                <div class="field field--grow">
+                    <label for="fSearch">Поиск по модели</label>
+                    <input class="input" id="fSearch" type="search" placeholder="например: 12600K, 7800 XT, Void, Phantom">
+                </div>
+                <div class="field">
+                    <label for="fType">Тип устройства</label>
+                    <select class="select" id="fType">
+                        <option value="all">Все</option>
+                        <option value="cpu">Процессоры</option>
+                        <option value="gpu">Видеокарты</option>
+                    </select>
+                </div>
+                <div class="field">
+                    <label for="fSort">Сортировка</label>
+                    <select class="select" id="fSort">
+                        <option value="name">По названию</option>
+                        <option value="price-asc">Цена ↑</option>
+                        <option value="price-desc">Цена ↓</option>
+                    </select>
+                </div>
+                <span class="found" aria-live="polite">8 товаров</span>
+            </div>
+
+            <div class="grid grid--3">
+                <!-- ===== ПРОЦЕССОРЫ ===== -->
+                <article class="card">
+                    <div class="card__media"><img src="assets/images/Phantom 2.png" alt="Процессор Phantom 2-2100F в магазине"></div>
+                    <span class="badge badge--ok">В наличии</span>
+                    <h3>Phantom 2‑2100F</h3>
+                    <p class="card__specs">CPU · 4 ядра / 8 потоков · Socket P2</p>
+                    <div class="card__price">9 900 ₽</div>
+                    <button class="btn btn--sm btn--block" type="button">В корзину</button>
+                </article>
+                <article class="card">
+                    <div class="card__media"><img src="assets/images/Phantom 4.png" alt="Процессор Phantom 4-2600K в магазине"></div>
+                    <span class="badge badge--ok">В наличии</span>
+                    <h3>Phantom 4‑2600K</h3>
+                    <p class="card__specs">CPU · 10 ядер / 16 потоков · разгон K</p>
+                    <div class="card__price">18 400 ₽</div>
+                    <button class="btn btn--sm btn--block" type="button">В корзину</button>
+                </article>
+                <article class="card">
+                    <div class="card__media"><img src="assets/images/Phantom 6.png" alt="Процессор Phantom 6-2700KF в магазине"></div>
+                    <span class="badge">Мало</span>
+                    <h3>Phantom 6‑2700KF</h3>
+                    <p class="card__specs">CPU · 20 ядер / 28 потоков · без iGPU</p>
+                    <div class="card__price">29 900 ₽</div>
+                    <button class="btn btn--sm btn--block" type="button">В корзину</button>
+                </article>
+                <article class="card">
+                    <div class="card__media"><img src="assets/images/Phantom 8.png" alt="Процессор Phantom 8-2900KS в магазине"></div>
+                    <span class="badge badge--ok">В наличии</span>
+                    <h3>Phantom 8‑2900KS</h3>
+                    <p class="card__specs">CPU · 24 ядра / 32 потока · флагман</p>
+                    <div class="card__price">44 900 ₽</div>
+                    <button class="btn btn--sm btn--block" type="button">В корзину</button>
+                </article>
+                <!-- ===== ВИДЕОКАРТЫ ===== -->
+                <article class="card">
+                    <div class="card__media"><img src="assets/images/Void.png" alt="Видеокарта Void 2400 в магазине"></div>
+                    <span class="badge badge--ok">В наличии</span>
+                    <h3>Void 2400</h3>
+                    <p class="card__specs">GPU · 8 ГБ GDDR6 · 128‑бит</p>
+                    <div class="card__price">21 900 ₽</div>
+                    <button class="btn btn--sm btn--block" type="button">В корзину</button>
+                </article>
+                <article class="card">
+                    <div class="card__media"><img src="assets/images/Void.png" alt="Видеокарта Void 2600 XT в магазине"></div>
+                    <span class="badge badge--ok">В наличии</span>
+                    <h3>Void 2600 XT</h3>
+                    <p class="card__specs">GPU · 12 ГБ GDDR6 · 192‑бит</p>
+                    <div class="card__price">32 400 ₽</div>
+                    <button class="btn btn--sm btn--block" type="button">В корзину</button>
+                </article>
+                <article class="card">
+                    <div class="card__media"><img src="assets/images/Void.png" alt="Видеокарта Void 2800 XT в магазине"></div>
+                    <span class="badge badge--err">Мало</span>
+                    <h3>Void 2800 XT</h3>
+                    <p class="card__specs">GPU · 16 ГБ GDDR6 · PCIe 5.0</p>
+                    <div class="card__price">49 900 ₽</div>
+                    <button class="btn btn--sm btn--block" type="button">В корзину</button>
+                </article>
+                <article class="card">
+                    <div class="card__media"><img src="assets/images/Void.png" alt="Видеокарта Void 2900 XT Pro в магазине"></div>
+                    <span class="badge">Под заказ</span>
+                    <h3>Void 2900 XT Pro</h3>
+                    <p class="card__specs">GPU · 24 ГБ GDDR6X · 384‑бит</p>
+                    <div class="card__price">89 900 ₽</div>
+                    <button class="btn btn--sm btn--block" type="button">В корзину</button>
+                </article>
+            </div>
+            <div class="empty" hidden><h3>Товары не найдены</h3><p>Попробуйте другой запрос или выберите «Все» в типе устройства.</p></div>
+
+            <!-- ===== КАК ПОКУПАТЬ ===== -->
+            <section class="section" style="padding:48px 0 0">
+                <div class="section__head" style="margin-bottom:24px">
+                    <span class="eyebrow">Условия</span>
+                    <h2>Как проходит покупка</h2>
+                </div>
+                <div class="grid grid--3">
+                    <div class="feature">
+                        <div class="feature__ic">01</div>
+                        <h3>Корзина и промокод</h3>
+                        <p>Добавьте CPU или GPU, примените промокод VOID10 / PHANTOM5 — скидка и доставка пересчитаются в корзине.</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature__ic">02</div>
+                        <h3>Доставка</h3>
+                        <p>Бесплатно от 5 000 ₽, иначе 290 ₽. Курьер по городу 1–2 дня, в регионы — транспортной компанией.</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature__ic">03</div>
+                        <h3>Гарантия и возврат</h3>
+                        <p>24 месяца на устройства Phantom и Void. Возврат в течение 14 дней через личный кабинет.</p>
+                    </div>
+                </div>
+                <p style="font-size:.82rem;margin-top:16px;color:var(--muted-2)">Оплата и регистрация не реализуются — это учебная имитация заказа без серверной части.</p>
+            </section>
+
+            <!-- ===== ПЕРЕХОД В ПРОДУКЦИЮ ===== -->
+            <section class="section" style="padding:40px 0 0">
+                <div class="notice notice--info" style="margin-bottom:18px">Ищете технологии и компоненты (Quasar, VoidSync, SuperNova, CryoFlow, MediaCore)? Они не продаются отдельно — идут в составе готовых ПК и ноутбуков. Полный обзор — в <a href="products.html" style="color:var(--accent-ink);text-decoration:underline;text-underline-offset:3px">Продукции</a>.</div>
+                <div class="card__row">
+                    <a class="btn" href="cart.html">Перейти в корзину</a>
+                    <a class="btn btn--ghost" href="products.html">Вся продукция и технологии</a>
+                    <a class="btn btn--ghost" href="drivers.html">Драйверы после покупки</a>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__col"><a class="brand" href="index.html"><span class="brand__text">Cygnus</span></a><p class="footer__about">Производство компонентов для ПК и мобильных устройств.</p></div>
+                <div class="footer__col"><h4>Продукция</h4><ul><li><a href="products.html">Каталог</a></li><li><a href="shop.html">Магазин</a></li><li><a href="drivers.html">Драйверы</a></li></ul></div>
+                <div class="footer__col"><h4>Сервис</h4><ul><li><a href="support.html">Поддержка</a></li><li><a href="account.html">Кабинет</a></li><li><a href="support.html">Гарантия</a></li></ul></div>
+                <div class="footer__col"><h4>Компания</h4><ul><li><a href="news.html">Новости</a></li><li><a href="index.html">О проекте</a></li><li><a href="support.html">Контакты</a></li></ul></div>
+            </div>
+            <div class="footer__bottom"><span>© 2026 Cygnus</span><a href="support.html">Политика конфиденциальности</a></div>
+        </div>
+    </footer>
+</body>
+</html>

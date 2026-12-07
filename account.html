@@ -1,0 +1,135 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Личный кабинет Cygnus — профиль, заказы и обращения</title>
+    <meta name="description" content="Кабинет покупателя Cygnus: данные профиля, история заказов со статусами, мои обращения и адреса доставки. Учебная имитация входа без сервера.">
+    <link rel="canonical" href="https://altefol.github.io/cygnus/account.html">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">К содержимому</a>
+
+    <header class="site-header">
+        <div class="container header__row">
+            <a class="brand" href="index.html"><img class="brand__mark" src="assets/images/Лого.png" alt="Логотип Cygnus"><span class="brand__text">Cygnus</span></a>
+            <nav class="nav" aria-label="Основное меню">
+                <a class="nav__link" href="products.html">Продукция</a>
+                <a class="nav__link" href="drivers.html">Драйверы</a>
+                <a class="nav__link" href="support.html">Поддержка</a>
+                <a class="nav__link" href="shop.html">Магазин</a>
+                <a class="nav__link" href="news.html">Новости</a>
+            </nav>
+            <div class="header__actions">
+                <a class="btn btn--ghost btn--sm desk" href="account.html" aria-current="page">Кабинет</a>
+                <a class="btn btn--sm cart-link" href="cart.html">Корзина<span class="cart-count" hidden>0</span></a>
+                <details class="mmenu">
+                    <summary aria-label="Открыть меню"></summary>
+                    <nav class="mmenu__list" aria-label="Мобильное меню">
+                        <a href="products.html">Продукция</a>
+                        <a href="drivers.html">Драйверы</a>
+                        <a href="support.html">Поддержка</a>
+                        <a href="shop.html">Магазин</a>
+                        <a href="news.html">Новости</a>
+                        <a class="is-active" href="account.html" aria-current="page">Кабинет</a>
+                        <a class="btn btn--sm" href="cart.html">Корзина</a>
+                    </nav>
+                </details>
+            </div>
+        </div>
+    </header>
+
+    <main id="main">
+        <div class="container" style="padding-top:36px;padding-bottom:60px">
+            <nav class="crumbs" aria-label="Хлебные крошки"><a href="index.html">Главная</a> / <span>Кабинет</span></nav>
+            <div class="section__head">
+                <span class="eyebrow">Аккаунт</span>
+                <h1>Личный кабинет</h1>
+                <p>Демо‑режим: данные тестовые, вход и заказы не обрабатываются сервером. Переключение разделов оживёт на этапе JavaScript.</p>
+            </div>
+
+            <div class="stack">
+                <section class="stack__block" id="profile">
+                    <h2>Профиль</h2>
+                    <div class="feature" style="display:flex;gap:18px;align-items:center;flex-wrap:wrap">
+                        <div class="feature__ic" style="width:54px;height:54px;font-size:1.2rem;margin:0">А</div>
+                        <div>
+                            <h3>Ампиев Арсэн Борисович</h3>
+                            <p style="margin-top:4px">Участник с ноября 2026 года.</p>
+                        </div>
+                        <a class="btn btn--sm btn--ghost" href="support.html" style="margin-left:auto">Редактировать</a>
+                    </div>
+                </section>
+
+                <section class="stack__block" id="orders">
+                    <h2>Мои заказы</h2>
+                    <div class="table-wrap">
+                        <table>
+                            <thead><tr><th>№</th><th>Дата</th><th>Позиции</th><th>Сумма</th><th>Статус</th></tr></thead>
+                            <tbody>
+                                <tr><td class="mono">CG‑004821</td><td class="mono">02.12.2026</td><td>Cygnus Phantom 8 2900KS ×1</td><td class="mono">31 300 ₽</td><td><span class="badge badge--ok">Доставлен</span></td></tr>
+                                <tr><td class="mono">CG‑004821</td><td class="mono">02.12.2026</td><td>Cygnus Void 2900 XT Pro ×1</td><td class="mono">31 300 ₽</td><td><span class="badge badge--ok">Доставлен</span></td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p style="font-size:.82rem;margin-top:12px">Статусы учебные. Повторить заказ можно через <a href="shop.html" style="color:var(--accent-ink)">магазин</a>.</p>
+                </section>
+
+                <section class="stack__block" id="tickets">
+                    <h2>Мои обращения</h2>
+                    <div class="table-wrap">
+                        <table>
+                            <thead><tr><th>№</th><th>Тема</th><th>Создано</th><th>Статус</th></tr></thead>
+                            <tbody>
+                                <tr><td class="mono">CG‑771204</td><td>Проблема с драйвером</td><td class="mono">19.11.2026</td><td><span class="badge">Отвечен</span></td></tr>
+                                <tr><td class="mono">CG‑771180</td><td>Вопрос по совместимости</td><td class="mono">12.11.2026</td><td><span class="badge badge--ok">Закрыт</span></td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <a class="btn btn--sm" href="support.html#ticket" style="margin-top:16px">Создать новое обращение</a>
+                </section>
+
+                <section class="stack__block" id="address">
+                    <h2>Адреса доставки</h2>
+                    <div class="grid grid--2">
+                        <div class="feature">
+                            <div class="feature__ic">⌂</div>
+                            <h3>Домашний</h3>
+                            <p>ул. Полевая, 12, кв. 4</p>
+                            <span class="badge badge--ok" style="margin-top:10px">Основной</span>
+                        </div>
+                        <div class="feature">
+                            <div class="feature__ic">▦</div>
+                            <h3>Рабочий</h3>
+                            <p>пр. Управления, 3, оф. 210</p>
+                            <a class="btn btn--sm btn--ghost" href="support.html" style="margin-top:10px">Изменить (имитация)</a>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="stack__block" id="session">
+                    <h2>Сессия</h2>
+                    <p style="margin-bottom:14px">В демо‑режиме выход возвращает на главную и не затрагивает реальные данные.</p>
+                    <a class="btn btn--ghost" href="index.html">Выйти</a>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__col"><a class="brand" href="index.html"><span class="brand__text">Cygnus</span></a><p class="footer__about">Производство компонентов для ПК и мобильных устройств.</p></div>
+                <div class="footer__col"><h4>Продукция</h4><ul><li><a href="products.html">Каталог</a></li><li><a href="shop.html">Магазин</a></li><li><a href="drivers.html">Драйверы</a></li></ul></div>
+                <div class="footer__col"><h4>Сервис</h4><ul><li><a href="support.html">Поддержка</a></li><li><a href="account.html">Кабинет</a></li><li><a href="support.html">Гарантия</a></li></ul></div>
+                <div class="footer__col"><h4>Компания</h4><ul><li><a href="news.html">Новости</a></li><li><a href="index.html">О проекте</a></li><li><a href="support.html">Контакты</a></li></ul></div>
+            </div>
+            <div class="footer__bottom"><span>© 2026 Cygnus</span><a href="support.html">Политика конфиденциальности</a></div>
+        </div>
+    </footer>
+</body>
+</html>

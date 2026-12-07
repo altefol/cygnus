@@ -1,0 +1,112 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Корзина Cygnus — состав заказа и расчёт стоимости</title>
+    <meta name="description" content="Корзина компонентов Cygnus: изменение количества, удаление позиций, промокод, расчёт доставки и итоговой суммы. Учебная имитация оформления без оплаты.">
+    <link rel="canonical" href="https://altefol.github.io/cygnus/cart.html">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">К содержимому</a>
+
+    <header class="site-header">
+        <div class="container header__row">
+            <a class="brand" href="index.html"><img class="brand__mark" src="assets/images/Лого.png" alt="Логотип Cygnus"><span class="brand__text">Cygnus</span></a>
+            <nav class="nav" aria-label="Основное меню">
+                <a class="nav__link" href="products.html">Продукция</a>
+                <a class="nav__link" href="drivers.html">Драйверы</a>
+                <a class="nav__link" href="support.html">Поддержка</a>
+                <a class="nav__link" href="shop.html">Магазин</a>
+                <a class="nav__link" href="news.html">Новости</a>
+            </nav>
+            <div class="header__actions">
+                <a class="btn btn--ghost btn--sm desk" href="account.html">Кабинет</a>
+                <a class="btn btn--sm cart-link" href="cart.html" aria-current="page">Корзина<span class="cart-count" hidden>0</span></a>
+                <details class="mmenu">
+                    <summary aria-label="Открыть меню"></summary>
+                    <nav class="mmenu__list" aria-label="Мобильное меню">
+                        <a href="products.html">Продукция</a>
+                        <a href="drivers.html">Драйверы</a>
+                        <a href="support.html">Поддержка</a>
+                        <a href="shop.html">Магазин</a>
+                        <a href="news.html">Новости</a>
+                        <a href="account.html">Кабинет</a>
+                        <a class="btn btn--sm is-active" href="cart.html" aria-current="page">Корзина</a>
+                    </nav>
+                </details>
+            </div>
+        </div>
+    </header>
+
+    <main id="main">
+        <div class="container" style="padding-top:36px;padding-bottom:60px">
+            <nav class="crumbs" aria-label="Хлебные крошки"><a href="index.html">Главная</a> / <a href="shop.html">Магазин</a> / <span>Корзина</span></nav>
+            <div class="section__head">
+                <span class="eyebrow">Корзина</span>
+                <h1>Корзина</h1>
+            </div>
+
+            <div class="cart__grid">
+                <div>
+                    <div class="line">
+                        <img class="line__img" src="assets/images/Phantom 8.png" alt="Phantom 8">
+                        <div class="line__info"><b>Phantom 8</b><span class="mono">24 900 ₽ / шт.</span></div>
+                        <div class="qty"><button type="button" aria-label="Уменьшить количество Phantom 8">−</button><b>1</b><button type="button" aria-label="Увеличить количество Phantom 8">+</button></div>
+                        <div class="line__sum">24 900 ₽</div>
+                        <button class="line__del" type="button">Удалить</button>
+                    </div>
+
+                    <section class="section" style="padding:28px 0 0">
+                        <h2 style="font-size:1.15rem;margin-bottom:16px">Похожие компоненты</h2>
+                        <div class="grid grid--3">
+                            <article class="card" style="padding:16px">
+                                <div class="card__media" style="height:96px"><img src="assets/images/Nebula.png" alt="Nebula"></div>
+                                <h3 style="font-size:1rem">Nebula</h3>
+                                <div class="card__price" style="font-size:1rem">79 800 ₽</div>
+                                <button class="btn btn--sm btn--block" type="button">В корзину</button>
+                            </article>
+                            <article class="card" style="padding:16px">
+                                <div class="card__media" style="height:96px"><img src="assets/images/Phantom 6.png" alt="Phantom 6"></div>
+                                <h3 style="font-size:1rem">Phantom 6</h3>
+                                <div class="card__price" style="font-size:1rem">17 400 ₽</div>
+                                <button class="btn btn--sm btn--block" type="button">В корзину</button>
+                            </article>
+                        </div>
+                    </section>
+                </div>
+
+                <aside class="summary-box">
+                    <h2>Ваш заказ</h2>
+                    <div class="promo">
+                        <input class="input" id="promo" type="text" placeholder="Промокод" autocomplete="off">
+                        <button class="btn btn--ghost btn--sm" type="button">Применить</button>
+                    </div>
+                    <div class="summary__row"><span>Товары (2)</span><b>31 300 ₽</b></div>
+                    <div class="summary__row"><span>Скидка</span><b>0 ₽</b></div>
+                    <div class="summary__row"><span>Доставка</span><b>бесплатно</b></div>
+                    <div class="summary__row summary__row--total"><span>Итого</span><b>31 300 ₽</b></div>
+                    <button class="btn btn--block" type="button" style="margin-top:16px">Оформить заказ</button>
+                    <p style="font-size:.76rem;margin-top:12px;color:var(--muted-2)">Доставка бесплатна от 5 000 ₽. Оплата и регистрация не реализуются — демонстрационная имитация.</p>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__col"><a class="brand" href="index.html"><span class="brand__text">Cygnus</span></a><p class="footer__about">Производство компонентов для ПК и мобильных устройств.</p></div>
+                <div class="footer__col"><h4>Продукция</h4><ul><li><a href="products.html">Каталог</a></li><li><a href="shop.html">Магазин</a></li><li><a href="drivers.html">Драйверы</a></li></ul></div>
+                <div class="footer__col"><h4>Сервис</h4><ul><li><a href="support.html">Поддержка</a></li><li><a href="account.html">Кабинет</a></li><li><a href="support.html">Гарантия</a></li></ul></div>
+                <div class="footer__col"><h4>Компания</h4><ul><li><a href="news.html">Новости</a></li><li><a href="index.html">О проекте</a></li><li><a href="support.html">Контакты</a></li></ul></div>
+            </div>
+            <div class="footer__bottom"><span>© 2026 Cygnus</span><a href="support.html">Политика конфиденциальности</a></div>
+        </div>
+    </footer>
+</body>
+</html>
