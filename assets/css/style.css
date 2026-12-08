@@ -1468,6 +1468,7 @@ tbody tr {
         --hh: 64px;
         --pad: 18px;
     }
+    
     .nav {
         display: none;
     }
@@ -1500,7 +1501,9 @@ tbody tr {
     .hero__show {
         gap: 10px;
     }
-
+    .brand__text {
+        display: none;
+    }
     .footer__grid {
         grid-template-columns: 1fr;
     }
